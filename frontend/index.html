@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Authentic Opinion Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>🔍 Authentic Opinion Detection</h1>
+      <p>DAA Based Review Classification System</p>
+    </div>
+
+    <div class="main-grid">
+
+      <!-- Input Card -->
+      <div class="card">
+        <h2>Review Input</h2>
+        <input type="number" id="userId"    placeholder="Enter User ID" />
+        <input type="number" id="productId" placeholder="Enter Product ID" />
+        <textarea id="feedback" placeholder="Enter Review"></textarea>
+        <button onclick="analyzeFeedback()">Analyze Review</button>
+      </div>
+
+      <!-- Result Card -->
+      <div class="card">
+        <h2>Analysis Result</h2>
+        <div class="result-row">
+          <span>Score</span>
+          <span id="score">-</span>
+        </div>
+        <div class="progress">
+          <div id="progressBar"></div>
+        </div>
+        <div class="result-row">
+          <span>Result</span>
+          <span id="result">-</span>
+        </div>
+        <div class="result-row">
+          <span>Signal</span>
+          <span id="signal">-</span>
+        </div>
+        <div class="result-row">
+          <span>Average Score</span>
+          <span id="avgScore">-</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Product Ranking -->
+    <div class="card">
+      <h2>🏆 Product Ranking</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Product ID</th>
+            <th>Average Score</th>
+          </tr>
+        </thead>
+        <tbody id="rankingBody"></tbody>
+      </table>
+    </div>
+
+    <!-- Algorithms Used -->
+    <div class="card">
+      <h2>⚙ Algorithms Used</h2>
+      <div class="algo-grid">
+        <div class="algo-card">Quick Sort</div>
+        <div class="algo-card">Binary Search</div>
+        <div class="algo-card">Frequency Count</div>
+        <div class="algo-card">Greedy</div>
+        <div class="algo-card">KMP</div>
+        <div class="algo-card">Rabin-Karp</div>
+        <div class="algo-card">Hashing</div>
+        <div class="algo-card">Merge Sort</div>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
